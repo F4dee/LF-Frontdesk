@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment & Scheduling - LF Desk Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+	<script src="js/script.js"> </script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">LF Desk Portal</div>
+    <ul class="nav-links">
+        <li><a href="/home">Home</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Enrollment & Scheduling</h1>
+        <p>Manage your course registration and academic schedule with ease.</p>
+    </div>
+</header>
+
+<section class="services">
+    <h2>Course Enrollment</h2>
+    <p>Register for courses and manage your schedule.</p>
+	<form id="enrollmentForm">
+	    <input type="text" name="courseCode" placeholder="Enter Course Code" required />
+	    <input type="date" name="startDate" placeholder="Select Start Date" required />
+	    <button class="hero btn" type="submit">Enroll</button>
+	</form>
+</section>
+
+<div id="successPopup" style="display:none; position:fixed; top:20px; right:20px; background:#2ecc71; color:white; padding:10px 15px; border-radius:5px; z-index:999;">
+    ✅ Enrollment successful!
+</div>
+
+<footer>
+    <p>&copy; 2025 LF Desk Portal. All rights reserved.</p>
+</footer>
+
+<style>
+	  .hero {
+	      background-color: #3498db;
+	      color: white;
+	      padding: 50px 0;  
+	      text-align: center;
+	      transition: background-color 0.3s ease-in-out;
+	  }
+
+	  .hero h1 {
+	      font-size: 2rem;  
+	      margin-bottom: 10px;
+	  }
+
+	  .hero p {
+	      font-size: 1rem; 
+	      margin-top: 10px;
+	  }
+      .hero .btn {
+          padding: 6px 15px;  
+          background-color: #f39c12;
+          color: white;
+          text-decoration: none;
+          font-size: 1rem; 
+          border-radius: 4px; 
+          transition: background-color 0.3s ease;
+      }
+
+      .hero .btn:hover {
+          background-color: #e67e22;
+      }
+ </style>
+
+</body>
+</html>
